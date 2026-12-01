@@ -1607,7 +1607,7 @@ const certifications = [
     date: "Nov 2026",
     credentialId: "GHKOFTFZRLBI",
     accent: "emerald",
-    credentialUrl: "https://coursera.org/verify/GHKOFTFZRLBI",
+    credentialUrl: "https://www.coursera.org/account/accomplishments/specialization/GHKOFTFZRLBI",
   },
   {
     title: "Foundations of Cybersecurity",
