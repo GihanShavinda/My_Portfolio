@@ -67,6 +67,10 @@ import project10Image2 from "../assets/projects/project 10/project_10_2.png";
 import project10Image3 from "../assets/projects/project 10/project_10_3.png";
 import project10Image4 from "../assets/projects/project 10/project_10_4.png";
 
+import project11Main from "../assets/projects/project 11/project_11_1.png";
+import project11Image2 from "../assets/projects/project 11/project_11_2.png";
+import project11Image3 from "../assets/projects/project 11/project_11_3.png";
+import project11Image4 from "../assets/projects/project 11/project_11_4.png";
 
 export const navLinks = [
   { id: "about", title: "About" },
@@ -554,6 +558,369 @@ const projects = [
         caption: "Purple Team response workflows and security operations interface",
       },
     ],
+  },
+  {
+  // ── card ──
+  slug: "cricintel-ai-intelligent-cricket-team-management-match-analytics-platform",
+  name: "🏏 CricIntel AI — Intelligent Cricket Team Management & Match Analytics Platform",
+
+  tagline:
+    "An AI-powered cricket management and analytics platform that combines team operations, match intelligence, player performance analysis and tactical decision support.",
+
+  description:
+    "A full-stack cricket team management and analytics platform developed using Laravel 12, React, TypeScript, PostgreSQL, Redis and Python-based AI services. CricIntel AI brings together organization management, player administration, ball-by-ball scoring, squad selection, training, scouting, opponent intelligence and tactical planning. It integrates machine learning-based predictive analytics, a grounded AI Strategy Assistant, natural-language analytics, real-time notifications and professional reporting to support data-driven cricket operations.",
+
+  tags: [
+    { name: "Laravel 12", color: "red-text-gradient" },
+    { name: "React / TypeScript", color: "blue-text-gradient" },
+    { name: "PostgreSQL", color: "green-text-gradient" },
+    { name: "Python / FastAPI", color: "orange-text-gradient" },
+    { name: "Machine Learning", color: "pink-text-gradient" },
+    { name: "Artificial Intelligence", color: "blue-text-gradient" },
+    { name: "Redis / Reverb", color: "green-text-gradient" },
+  ],
+
+  image: project11Main,
+  source_code_link: "https://github.com/GihanShavinda/CricIntel",
+  live_link: "",
+
+  // ── case study ──
+  overview:
+    "CricIntel AI is an intelligent cricket team management, match analytics and tactical decision-support platform designed to bring cricket operations and data-driven insights into one integrated environment. It provides comprehensive workflows for administrators, coaches, analysts, selectors, team managers and players. The platform combines structured cricket management features with statistical analysis, machine learning predictions and AI-assisted tactical recommendations to support informed decisions across team preparation and match operations.",
+
+  industry:
+    "Artificial Intelligence · Full-Stack Development · Sports Technology · Cricket Analytics",
+
+  deliverables: [
+    "Full-stack cricket team management platform",
+    "Role-based authentication and access management",
+    "Organization, club, team and season management",
+    "Player profiles, memberships and availability management",
+    "Venue, tournament and fixture management",
+    "Ball-by-ball match scoring and innings management",
+    "Player and team performance statistics",
+    "Interactive match and performance analytics dashboards",
+    "Real-time match updates and communication",
+    "Squad selection and Playing XI management",
+    "Batting order and bowling role planning",
+    "Player training and development management",
+    "Scouting and recruitment workflows",
+    "Opponent intelligence and tactical analysis",
+    "Collaborative tactical planning",
+    "Machine learning-based predictive analytics",
+    "Grounded AI Strategy Assistant",
+    "Natural-language cricket analytics",
+    "Real-time notification management",
+    "Professional PDF, Excel and CSV report generation",
+  ],
+
+  technologies: [
+    "PHP 8.3",
+    "Laravel 12",
+    "React",
+    "TypeScript",
+    "Vite",
+    "PostgreSQL 18",
+    "Redis",
+    "Python",
+    "FastAPI",
+    "Scikit-learn",
+    "Laravel Sanctum",
+    "Laravel Reverb",
+    "REST APIs",
+    "Machine Learning",
+    "AI Integration",
+    "PDF / Excel / CSV Export",
+  ],
+
+  role:
+    "Full-Stack Development · Backend Engineering · AI/ML Integration · Database Design · System Architecture",
+
+  projectType:
+    "Intelligent Cricket Team Management & Analytics Platform",
+
+  status: "Completed · 18 Implementation Phases",
+
+  highlights: [
+    "Integrates cricket team operations and match analytics in one platform",
+    "Implements structured ball-by-ball scoring and statistical analysis",
+    "Provides role-based workflows for six different user roles",
+    "Combines player performance analysis with opponent intelligence",
+    "Integrates machine learning-based predictive analytics",
+    "Provides grounded AI-assisted tactical recommendations",
+    "Supports natural-language analytics through controlled query services",
+    "Implements real-time communication and notification workflows",
+    "Generates professional cricket reports in PDF, Excel and CSV formats",
+  ],
+
+  context:
+    "Cricket teams generate large amounts of information through player performances, match statistics, training activities, squad decisions and opponent analysis. However, these activities are often managed using separate tools and disconnected records, making it difficult to maintain a complete operational picture. CricIntel AI was developed to bring these workflows together while making cricket-related information more accessible through analytics and intelligent decision-support capabilities.",
+
+  problem:
+    "Managing a cricket team involves coordinating players, squads, fixtures, training sessions, match scoring, performance statistics and tactical preparation. Traditional approaches often rely on disconnected spreadsheets and manual processes, limiting the ability to analyze performance consistently and make data-driven decisions. Coaches, analysts and selectors also need efficient ways to interpret historical match information, evaluate player performance and understand opponent strengths and weaknesses.",
+
+  solution:
+    "CricIntel AI provides an integrated cricket management platform with dedicated workflows for team administration, player management, match operations, squad selection, training and scouting. Its analytics services process match and player performance data to generate meaningful insights. Machine learning capabilities support predictive analysis, while the grounded AI Strategy Assistant and controlled natural-language analytics provide additional decision-support capabilities. Real-time notifications, collaborative workflows and professional report exports complete the platform.",
+
+  architecture: [
+    {
+      title: "Frontend Application",
+      detail:
+        "React and TypeScript provide the interactive user interface for team administration, player management, match scoring, analytics dashboards, tactical planning and reporting.",
+    },
+    {
+      title: "Backend Application",
+      detail:
+        "Laravel 12 provides REST APIs, business logic, authentication, authorization and application services for the platform's cricket management workflows.",
+    },
+    {
+      title: "Database & Cache Layer",
+      detail:
+        "PostgreSQL stores structured organization, team, player, match and analytics information, while Redis supports caching and background application processing.",
+    },
+    {
+      title: "Match Scoring & Analytics",
+      detail:
+        "A structured Match–Innings–Over–Delivery scoring model supports ball-by-ball match recording, statistical calculations and player performance analysis.",
+    },
+    {
+      title: "AI & Machine Learning Services",
+      detail:
+        "Python, FastAPI and Scikit-learn provide machine learning-based predictive analytics and integration with the main Laravel application.",
+    },
+    {
+      title: "AI Strategy & Natural-Language Analytics",
+      detail:
+        "Grounded AI services support tactical recommendations and natural-language analytics through controlled application services and validated data access.",
+    },
+    {
+      title: "Real-Time Communication",
+      detail:
+        "Laravel Reverb supports real-time match updates, private communication channels and notification delivery across relevant application workflows.",
+    },
+    {
+      title: "Background Processing & Reporting",
+      detail:
+        "Laravel queue workers handle background jobs, notifications and report generation, supporting PDF, Excel and CSV exports.",
+    },
+  ],
+
+  features: [
+    {
+      title: "Team & organization management",
+      detail:
+        "Manages organizations, clubs, teams, seasons and user access through structured administrative workflows.",
+      meta: "TEAM MANAGEMENT",
+    },
+    {
+      title: "Player management",
+      detail:
+        "Maintains player profiles, team memberships, playing positions, availability and supporting player information.",
+      meta: "PLAYER MANAGEMENT",
+    },
+    {
+      title: "Ball-by-ball match scoring",
+      detail:
+        "Records match events through a structured Match–Innings–Over–Delivery model and supports detailed match statistics.",
+      meta: "MATCH OPERATIONS",
+    },
+    {
+      title: "Performance analytics",
+      detail:
+        "Provides player and team performance statistics through interactive analytics dashboards and structured statistical analysis.",
+      meta: "ANALYTICS",
+    },
+    {
+      title: "Squad selection",
+      detail:
+        "Supports squad management, Playing XI selection, batting order configuration and bowling role planning.",
+      meta: "TEAM SELECTION",
+    },
+    {
+      title: "Training & player development",
+      detail:
+        "Organizes training activities and supports player development workflows within the team management environment.",
+      meta: "PLAYER DEVELOPMENT",
+    },
+    {
+      title: "Scouting & recruitment",
+      detail:
+        "Provides scouting and recruitment workflows to organize player evaluation and talent identification activities.",
+      meta: "SCOUTING",
+    },
+    {
+      title: "Opponent intelligence",
+      detail:
+        "Analyzes opponent performance patterns, phase-based scoring trends and tactical matchups to support preparation.",
+      meta: "OPPONENT ANALYSIS",
+    },
+    {
+      title: "Predictive analytics",
+      detail:
+        "Integrates Python-based machine learning services to support predictive analysis using cricket performance data.",
+      meta: "MACHINE LEARNING",
+    },
+    {
+      title: "AI Strategy Assistant",
+      detail:
+        "Provides grounded AI-assisted tactical insights and recommendations using relevant platform information and evidence.",
+      meta: "AI ASSISTANT",
+    },
+    {
+      title: "Natural-language analytics",
+      detail:
+        "Allows users to request supported cricket analytics using natural-language questions processed through controlled query services.",
+      meta: "INTELLIGENT ANALYTICS",
+    },
+    {
+      title: "Real-time notifications",
+      detail:
+        "Delivers application notifications for relevant team, squad, training, fixture and tactical collaboration events.",
+      meta: "REAL-TIME",
+    },
+    {
+      title: "Professional reporting",
+      detail:
+        "Generates structured cricket reports covering player performance, matches, teams, opponents, training, scouting, tournaments and tactical preparation.",
+      meta: "REPORTING",
+    },
+  ],
+
+  implementation: [
+    "Designed and developed a full-stack application using Laravel 12, React and TypeScript",
+    "Implemented authentication and role-based access control using Laravel Sanctum",
+    "Developed organization, club, team and season management workflows",
+    "Implemented player profiles, memberships, positions and availability management",
+    "Developed venue, tournament and fixture management capabilities",
+    "Implemented deterministic ball-by-ball match scoring and innings management",
+    "Developed player and team performance statistics and analytics services",
+    "Built interactive analytics dashboards using React and TypeScript",
+    "Integrated Laravel Reverb for real-time match communication",
+    "Developed squad selection, Playing XI and batting and bowling role management",
+    "Implemented training, player development and scouting workflows",
+    "Developed opponent intelligence and phase-based tactical analysis",
+    "Implemented collaborative tactical planning and preparation workflows",
+    "Integrated Python and FastAPI-based machine learning services",
+    "Developed a grounded AI Strategy Assistant with evidence-oriented validation",
+    "Implemented controlled natural-language analytics using supported query intents",
+    "Developed database, email and real-time notification workflows",
+    "Implemented background processing using Laravel queue workers and Redis",
+    "Developed professional PDF, Excel and CSV report generation",
+    "Organized the platform into 18 implementation phases covering core operations, analytics, AI and reporting",
+  ],
+
+  security: [
+    {
+      title: "Authentication",
+      detail:
+        "Uses Laravel Sanctum to provide authenticated application access and protect API resources.",
+      category: "Authentication",
+    },
+    {
+      title: "Role-based access control",
+      detail:
+        "Implements separate roles and permission-aware workflows for administrators, coaches, analysts, selectors, team managers and players.",
+      category: "Access Control",
+    },
+    {
+      title: "Controlled analytics access",
+      detail:
+        "Processes natural-language analytics through supported intent handling and controlled query services rather than unrestricted SQL execution.",
+      category: "Data Access",
+    },
+    {
+      title: "Grounded AI responses",
+      detail:
+        "Uses relevant platform evidence and validation mechanisms to support grounded AI-generated tactical insights.",
+      category: "AI Reliability",
+    },
+    {
+      title: "Private real-time channels",
+      detail:
+        "Uses private communication channels for relevant user-specific real-time notification workflows.",
+      category: "Communication Security",
+    },
+  ],
+
+  engineering: [
+    {
+      title: "Modular full-stack architecture",
+      detail:
+        "Separates the React and TypeScript frontend from Laravel backend services and supporting Python-based AI components.",
+      category: "Architecture",
+    },
+    {
+      title: "Structured cricket data model",
+      detail:
+        "Uses relational data structures to organize teams, players, seasons, fixtures, matches, innings, overs and deliveries.",
+      category: "Database Engineering",
+    },
+    {
+      title: "Deterministic scoring engine",
+      detail:
+        "Uses structured match events and deterministic scoring logic to maintain consistent ball-by-ball match records and statistics.",
+      category: "Backend Engineering",
+    },
+    {
+      title: "Machine learning integration",
+      detail:
+        "Connects Python and Scikit-learn-based predictive analytics with the main Laravel application through FastAPI services.",
+      category: "AI Integration",
+    },
+    {
+      title: "Grounded AI decision support",
+      detail:
+        "Combines platform evidence, controlled analytics services and validation mechanisms to support tactical AI assistance.",
+      category: "AI Engineering",
+    },
+    {
+      title: "Real-time application workflows",
+      detail:
+        "Uses Laravel Reverb and background processing to support real-time communication and notification delivery.",
+      category: "Real-Time Engineering",
+    },
+    {
+      title: "Asynchronous report generation",
+      detail:
+        "Uses queued background processing to handle report generation and export management.",
+      category: "Performance & Scalability",
+    },
+  ],
+
+  outcomes: [
+    {
+      value: "18",
+      label: "Implementation phases completed",
+    },
+    {
+      value: "6",
+      label: "Dedicated application user roles",
+    },
+    {
+      value: "AI/ML",
+      label: "Predictive analytics and grounded AI decision support",
+    },
+    {
+      value: "8",
+      label: "Professional cricket report types",
+    },
+  ],
+
+  gallery: [
+    {
+      src: project11Image2,
+      caption: "CricIntel AI cricket management and analytics dashboard",
+    },
+    {
+      src: project11Image3,
+      caption: "Match analytics and cricket performance insights",
+    },
+    {
+      src: project11Image4,
+      caption: "CricIntel AI team operations and intelligent decision-support interface",
+    },
+  ],
+
   },
   {
   // ── card ──
