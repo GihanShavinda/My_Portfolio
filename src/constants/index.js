@@ -57,6 +57,12 @@ import project08Image2 from "../assets/projects/project 08/project_08_2.png";
 import project08Image3 from "../assets/projects/project 08/project_08_3.png";
 import project08Image4 from "../assets/projects/project 08/project_08_4.png";
 
+import project09Main from "../assets/projects/project 09/project_09_1.png";
+import project09Image2 from "../assets/projects/project 09/project_09_2.png";
+import project09Image3 from "../assets/projects/project 09/project_09_3.png";
+import project09Image4 from "../assets/projects/project 09/project_09_4.png";
+
+
 export const navLinks = [
   { id: "about", title: "About" },
   { id: "skills", title: "Skills" },
@@ -273,6 +279,278 @@ const experiences = [
 //   designSystem { colors[], typography[] }, gallery[], live_link
 const projects = [
     {
+    // ── card ──
+    slug: "purpleforge-ai-purple-team-detection-investigation-soar",
+    name: "🛡️ PurpleForge AI — Purple Team Detection, Investigation & SOAR Platform",
+    tagline: "Bridging offensive security validation and defensive detection through an integrated Purple Team platform",
+    description:
+      "A full-stack Purple Team security engineering platform developed across 20 implementation milestones. PurpleForge AI integrates Windows and Linux security telemetry collection, network monitoring, threat detection, event correlation, threat hunting, MITRE ATT&CK mapping, AI-assisted anomaly analysis, investigation workflows and human-approved SOAR simulations. It connects controlled attack activity in an isolated VMware environment with defensive monitoring and evidence-driven response.",
+    tags: [
+      { name: "Python / FastAPI", color: "blue-text-gradient" },
+      { name: "Angular / TypeScript", color: "pink-text-gradient" },
+      { name: "PostgreSQL", color: "green-text-gradient" },
+      { name: "MITRE ATT&CK", color: "orange-text-gradient" },
+      { name: "SOAR", color: "blue-text-gradient" },
+    ],
+    image: project09Main,
+    source_code_link: "https://github.com/GihanShavinda/PurpleLoop",
+    live_link: "",
+
+    // ── case study ──
+    overview:
+      "PurpleForge AI is a Purple Team security engineering platform designed to connect adversary simulation, security telemetry, detection engineering and incident response in one integrated environment. It collects endpoint and network security events from Windows and Linux lab systems, processes and correlates security evidence, supports threat hunting and MITRE ATT&CK-aligned investigations, and provides AI-assisted anomaly analysis. Its response workflows emphasize controlled execution, human approval, traceability and measurable detection validation. The platform is developed and tested using an isolated VMware-based cybersecurity lab.",
+    industry: "Cybersecurity · Security Engineering · Purple Team · SOC Operations",
+    deliverables: [
+      "Full-stack Purple Team security operations platform",
+      "Windows and Linux security telemetry collection",
+      "Sysmon and Linux event monitoring integration",
+      "Network security monitoring and event ingestion",
+      "Centralized security event normalization and processing",
+      "Threat detection and event correlation workflows",
+      "MITRE ATT&CK-aligned detection and investigation context",
+      "Threat hunting and security investigation workspace",
+      "AI-assisted anomaly analysis and detection insights",
+      "Incident management and evidence-based investigation",
+      "Detection validation and coverage evaluation workflows",
+      "Human-approved SOAR and response simulations",
+      "VMware-based isolated cyber range integration",
+      "Security monitoring dashboards and operational reporting",
+    ],
+    technologies: [
+      "Python 3.12",
+      "FastAPI",
+      "Angular",
+      "TypeScript",
+      "PostgreSQL",
+      "Redis",
+      "Scikit-learn",
+      "Suricata",
+      "Sysmon",
+      "Linux",
+      "Windows",
+      "VMware Workstation",
+      "MITRE ATT&CK",
+      "pytest",
+      "REST APIs",
+    ],
+    role: "Security Engineering · Purple Team Development · Detection Engineering · Full-Stack Development",
+    projectType: "Purple Team Detection, Investigation & SOAR Platform",
+    status: "Implemented · VMware-based lab integration",
+    highlights: [
+      "Connects controlled offensive activity with defensive telemetry and detection workflows",
+      "Combines endpoint and network monitoring in a centralized security platform",
+      "Supports threat hunting, event correlation and MITRE ATT&CK-aligned investigations",
+      "Integrates AI-assisted anomaly analysis into security investigation workflows",
+      "Emphasizes human-approved response, auditability and controlled SOAR simulations",
+      "Provides a VMware-based environment for practical security validation",
+    ],
+
+    context:
+      "Security teams often operate offensive testing, endpoint monitoring, threat detection, investigation and incident response through separate tools. This separation makes it difficult to connect simulated attacker behavior with the telemetry generated by affected systems and determine whether defensive controls can detect and investigate the activity. PurpleForge AI was developed to bring these workflows together in a reproducible Purple Team environment.",
+    problem:
+      "A security platform needs more than isolated alerts or attack simulations. It must collect meaningful telemetry, identify suspicious behavior, correlate related events, provide investigation context and help validate whether defensive controls can recognize simulated adversary activity. Response workflows must also prevent unsafe automated actions and preserve analyst oversight.",
+    solution:
+      "PurpleForge AI provides an integrated workflow connecting VMware-based lab systems, Windows and Linux telemetry collectors, network monitoring, event processing, detection and correlation services, threat hunting, AI-assisted analysis and incident investigation. It incorporates MITRE ATT&CK context and detection validation while using controlled, human-approved SOAR workflows to support safe response simulation and operational traceability.",
+
+    architecture: [
+      {
+        title: "Cyber Range & Attack Simulation",
+        detail: "An isolated VMware environment provides Windows, Linux and Kali systems for controlled offensive testing and defensive validation.",
+      },
+      {
+        title: "Telemetry Collection",
+        detail: "Windows and Linux collectors gather endpoint and security events, while network monitoring tools provide additional security evidence.",
+      },
+      {
+        title: "Ingestion & Normalization",
+        detail: "FastAPI services receive, validate and normalize collected telemetry into structured security events.",
+      },
+      {
+        title: "Detection & Correlation",
+        detail: "Detection logic analyzes security events, identifies suspicious activity and correlates related observations into investigation context.",
+      },
+      {
+        title: "Threat Intelligence & Hunting",
+        detail: "Analyst workflows support threat hunting, MITRE ATT&CK mapping and investigation of suspicious behavior.",
+      },
+      {
+        title: "AI-Assisted Analysis",
+        detail: "Machine-learning-assisted anomaly analysis helps identify unusual activity and provides additional investigation insights.",
+      },
+      {
+        title: "SOAR & Response",
+        detail: "Controlled response workflows support simulations, approval requirements and auditable security operations.",
+      },
+      {
+        title: "Analyst Dashboard & Evaluation",
+        detail: "The Angular interface presents security monitoring, investigation and detection-validation information.",
+      },
+    ],
+
+    features: [
+      {
+        title: "Integrated security telemetry",
+        detail: "Collects endpoint and network security observations from connected Windows and Linux lab systems.",
+        meta: "TELEMETRY",
+      },
+      {
+        title: "Detection engineering",
+        detail: "Processes normalized events through security detection workflows to identify suspicious activity.",
+        meta: "DETECTION",
+      },
+      {
+        title: "Event correlation",
+        detail: "Connects related security observations to support incident investigation and provide broader activity context.",
+        meta: "CORRELATION",
+      },
+      {
+        title: "MITRE ATT&CK mapping",
+        detail: "Associates relevant observed behaviors with adversary tactics and techniques for structured investigation.",
+        meta: "ATT&CK",
+      },
+      {
+        title: "Threat hunting",
+        detail: "Provides workflows for searching and investigating security telemetry to identify suspicious patterns.",
+        meta: "HUNTING",
+      },
+      {
+        title: "AI-assisted anomaly analysis",
+        detail: "Uses machine-learning-assisted analysis to help identify unusual activity within collected security events.",
+        meta: "AI / ML",
+      },
+      {
+        title: "Detection validation",
+        detail: "Connects controlled lab activity with defensive monitoring to evaluate detection visibility and coverage.",
+        meta: "VALIDATION",
+      },
+      {
+        title: "Human-approved SOAR",
+        detail: "Supports controlled response simulations with analyst approval and traceable security operations.",
+        meta: "SOAR",
+      },
+    ],
+
+    implementation: [
+      "Developed a FastAPI backend for security telemetry ingestion and platform services",
+      "Built an Angular and TypeScript interface for security monitoring and investigation workflows",
+      "Integrated PostgreSQL for persistent platform and security operations data",
+      "Implemented Windows and Linux telemetry collection workflows",
+      "Integrated Sysmon-based Windows monitoring and Linux security event collection",
+      "Connected network monitoring and detection components to the security event pipeline",
+      "Implemented security event processing, detection and correlation workflows",
+      "Integrated MITRE ATT&CK context into security investigation workflows",
+      "Developed threat hunting and incident investigation capabilities",
+      "Integrated AI-assisted anomaly analysis into security operations",
+      "Implemented controlled SOAR and human-approved response simulations",
+      "Connected the platform to an isolated VMware-based cybersecurity lab",
+      "Developed evaluation workflows for detection and security validation",
+    ],
+
+    security: [
+      {
+        title: "Isolated cyber range",
+        detail: "Uses a controlled VMware environment to conduct practical security testing without intentionally exposing production systems.",
+        category: "Lab Security",
+      },
+      {
+        title: "Telemetry-based investigations",
+        detail: "Uses collected security evidence to support investigation rather than relying only on isolated alert descriptions.",
+        category: "Forensics",
+      },
+      {
+        title: "MITRE ATT&CK alignment",
+        detail: "Uses a recognized adversary behavior framework to organize detection and investigation context.",
+        category: "Threat Mapping",
+      },
+      {
+        title: "Human-approved response",
+        detail: "Keeps response workflows controlled through approval-oriented processes instead of unrestricted automated execution.",
+        category: "SOAR Safety",
+      },
+      {
+        title: "Evidence traceability",
+        detail: "Supports investigation workflows with structured security event information and operational context.",
+        category: "Auditability",
+      },
+    ],
+
+    engineering: [
+      {
+        title: "Full-stack platform architecture",
+        detail: "Separates the Angular presentation layer from FastAPI backend services and persistent PostgreSQL data.",
+        category: "Architecture",
+      },
+      {
+        title: "Multi-platform telemetry",
+        detail: "Integrates Windows and Linux security monitoring into a centralized event-processing workflow.",
+        category: "Integration",
+      },
+      {
+        title: "Modular security workflows",
+        detail: "Organizes telemetry, detection, investigation, AI-assisted analysis and response into distinct platform capabilities.",
+        category: "Maintainability",
+      },
+      {
+        title: "Purple Team validation",
+        detail: "Connects controlled offensive activity with defensive monitoring to examine detection visibility and response workflows.",
+        category: "Validation",
+      },
+      {
+        title: "Controlled response design",
+        detail: "Emphasizes approval, traceability and controlled simulations when handling response operations.",
+        category: "Security Engineering",
+      },
+    ],
+
+    outcomes: [
+      {
+        value: "20",
+        label: "Implementation milestones across the platform development",
+      },
+      {
+        value: "2 OS",
+        label: "Windows and Linux security telemetry integration",
+      },
+      {
+        value: "Purple",
+        label: "Integrated offensive validation and defensive security workflows",
+      },
+      {
+        value: "HITL",
+        label: "Human-approved response and SOAR simulation approach",
+      },
+    ],
+
+    designSystem: {
+      colors: [
+        { name: "Cyber Cyan", hex: "#22D3EE" },
+        { name: "Purple Team Violet", hex: "#8B5CF6" },
+        { name: "Threat Red", hex: "#F43F5E" },
+        { name: "Secure Green", hex: "#22E39A" },
+        { name: "Deep Navy", hex: "#08111F" },
+      ],
+      typography: [
+        "Interface sans — analyst dashboards and investigation workflows",
+        "Monospace — telemetry, security events and technical evidence",
+      ],
+    },
+
+    gallery: [
+      {
+        src: project09Image2,
+        caption: "PurpleForge AI security monitoring dashboard and operational overview",
+      },
+      {
+        src: project09Image3,
+        caption: "Threat detection, investigation and security analytics interface",
+      },
+      {
+        src: project09Image4,
+        caption: "Purple Team response workflows and security operations interface",
+      },
+    ],
+  },
+  {
     // ── card ──
     slug: "cloudhunt-aws-cloud-threat-detection-response",
     name: "☁️ CloudHunt — Agentless AWS Cloud Threat Detection & Response",
