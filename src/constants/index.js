@@ -62,6 +62,11 @@ import project09Image2 from "../assets/projects/project 09/project_09_2.png";
 import project09Image3 from "../assets/projects/project 09/project_09_3.png";
 import project09Image4 from "../assets/projects/project 09/project_09_4.png";
 
+import project10Main from "../assets/projects/project 10/project_10_1.png";
+import project10Image2 from "../assets/projects/project 10/project_10_2.png";
+import project10Image3 from "../assets/projects/project 10/project_10_3.png";
+import project10Image4 from "../assets/projects/project 10/project_10_4.png";
+
 
 export const navLinks = [
   { id: "about", title: "About" },
@@ -278,7 +283,7 @@ const experiences = [
 //   overview, industry, deliverables[], context, problem, solution,
 //   designSystem { colors[], typography[] }, gallery[], live_link
 const projects = [
-    {
+  {
     // ── card ──
     slug: "purpleforge-ai-purple-team-detection-investigation-soar",
     name: "🛡️ PurpleForge AI — Purple Team Detection, Investigation & SOAR Platform",
@@ -549,6 +554,307 @@ const projects = [
         caption: "Purple Team response workflows and security operations interface",
       },
     ],
+  },
+  {
+  // ── card ──
+  slug: "lifepilot-ai-personal-life-operations-automation-platform",
+  name: "🤖 LifePilot AI — Personal Life Operations & AI Automation Platform",
+  tagline:
+    "An AI-powered personal life management platform that brings everyday responsibilities, information and workflows into one intelligent workspace.",
+  description:
+    "A full-stack personal life operations platform developed using Laravel 12, React, TypeScript, PostgreSQL and Redis. LifePilot AI integrates household collaboration, document management, task and obligation tracking, financial records, subscriptions, assets, warranties, calendar management, notifications and intelligent search. Its grounded AI assistant provides evidence-based insights and recommendations, while approval-controlled workflows ensure that important actions remain under user control.",
+  tags: [
+    { name: "Laravel 12", color: "red-text-gradient" },
+    { name: "React / TypeScript", color: "blue-text-gradient" },
+    { name: "PostgreSQL", color: "green-text-gradient" },
+    { name: "Redis", color: "pink-text-gradient" },
+    { name: "FastAPI / AI", color: "orange-text-gradient" },
+    { name: "AI Automation", color: "blue-text-gradient" },
+  ],
+  image: project10Main,
+  source_code_link: "",
+  live_link: "",
+
+  // ── case study ──
+  overview:
+    "LifePilot AI is a personal life operations and automation platform designed to centralize household information, responsibilities, documents and everyday workflows. It combines structured life-management features with a grounded AI assistant that uses authorized household evidence to generate relevant answers, insights and recommendations. The platform includes approval-controlled actions, authorization checks and audit trails to maintain user oversight and accountability.",
+  industry: "Artificial Intelligence · Full-Stack Development · Productivity · Life Management",
+  deliverables: [
+    "Full-stack personal life operations platform",
+    "Household collaboration and shared workspace",
+    "Document vault and document version management",
+    "Document extraction and information intelligence",
+    "Tasks, obligations and reminder management",
+    "Personal finance and expense tracking",
+    "Subscription management and renewal tracking",
+    "Asset and warranty management",
+    "Calendar and notification management",
+    "Life graph and intelligent search",
+    "Grounded AI assistant with evidence-based responses",
+    "Explainable analytics and recommendations",
+    "Approval-controlled AI action workflows",
+    "Authorization checks and audit trails",
+    "Analytics and reporting capabilities",
+  ],
+
+  technologies: [
+    "PHP 8.3",
+    "Laravel 12",
+    "React",
+    "TypeScript",
+    "PostgreSQL",
+    "Redis",
+    "Python",
+    "FastAPI",
+    "Scikit-learn",
+    "Laravel Sanctum",
+    "Laravel Reverb",
+    "REST APIs",
+    "Vite",
+  ],
+
+  role: "Full-Stack Development · AI Integration · Backend Engineering · System Architecture",
+  projectType: "Personal Life Operations & AI Automation Platform",
+  status: "Implemented · Local development environment",
+
+  highlights: [
+    "Centralizes personal and household management workflows in one platform",
+    "Integrates document intelligence with everyday life administration",
+    "Provides grounded AI assistance using authorized household information",
+    "Supports evidence-based recommendations and explainable insights",
+    "Uses approval-controlled workflows for important actions",
+    "Implements authorization checks and auditability",
+  ],
+
+  context:
+    "Personal and household responsibilities are often distributed across separate applications, documents, calendars and financial records. This fragmentation makes it difficult to maintain a complete understanding of obligations, important information, upcoming events and recurring responsibilities. LifePilot AI was developed to bring these activities together in a centralized and intelligent environment.",
+
+  problem:
+    "Managing everyday life requires people to coordinate documents, finances, subscriptions, assets, tasks, deadlines and household responsibilities across multiple systems. Traditional productivity tools often manage these activities separately and provide limited context-aware assistance. AI-powered automation also requires safeguards to ensure that recommendations and proposed actions remain grounded in authorized information and under user control.",
+
+  solution:
+    "LifePilot AI provides an integrated personal life operations platform combining document management, household collaboration, task tracking, financial management, subscriptions, assets, calendar services and intelligent search. Its AI assistant generates grounded responses and evidence-based recommendations using authorized household data. Approval-controlled workflows, authorization checks and audit trails help maintain accountability when handling important actions.",
+
+  architecture: [
+    {
+      title: "Frontend Application",
+      detail:
+        "A React and TypeScript application provides the user interface for household management, documents, tasks, finances and AI-assisted workflows.",
+    },
+    {
+      title: "Backend Application",
+      detail:
+        "Laravel 12 provides application services, REST APIs, business logic, authentication and authorization.",
+    },
+    {
+      title: "Data & Cache Layer",
+      detail:
+        "PostgreSQL stores structured application information, while Redis supports caching and background processing.",
+    },
+    {
+      title: "Document Intelligence",
+      detail:
+        "Document management and extraction workflows organize important household information and make it available for relevant platform services.",
+    },
+    {
+      title: "AI Service",
+      detail:
+        "FastAPI and Python-based AI services support intelligent analysis, grounded assistance and evidence-based recommendations.",
+    },
+    {
+      title: "Real-Time Communication",
+      detail:
+        "Laravel Reverb supports real-time application communication and notification workflows.",
+    },
+    {
+      title: "Approval & Audit Layer",
+      detail:
+        "Approval-controlled workflows, authorization checks and audit trails help ensure that important actions remain traceable and user-approved.",
+    },
+  ],
+
+  features: [
+    {
+      title: "Household collaboration",
+      detail:
+        "Provides a shared environment for organizing household information and coordinating responsibilities.",
+      meta: "COLLABORATION",
+    },
+    {
+      title: "Document intelligence",
+      detail:
+        "Centralizes important documents with document management, versioning and information extraction capabilities.",
+      meta: "DOCUMENTS",
+    },
+    {
+      title: "Task & obligation management",
+      detail:
+        "Helps organize responsibilities, deadlines, recurring obligations and reminders.",
+      meta: "PRODUCTIVITY",
+    },
+    {
+      title: "Financial management",
+      detail:
+        "Supports personal finance records and expense management within the platform.",
+      meta: "FINANCE",
+    },
+    {
+      title: "Subscription tracking",
+      detail:
+        "Organizes subscription information and helps track recurring payments and renewals.",
+      meta: "SUBSCRIPTIONS",
+    },
+    {
+      title: "Asset & warranty management",
+      detail:
+        "Maintains information about personal assets, ownership records and warranty details.",
+      meta: "ASSETS",
+    },
+    {
+      title: "Grounded AI assistant",
+      detail:
+        "Provides AI assistance using authorized household information with evidence-based responses.",
+      meta: "AI ASSISTANT",
+    },
+    {
+      title: "Approval-controlled workflows",
+      detail:
+        "Keeps important AI-assisted actions subject to user approval, authorization checks and audit trails.",
+      meta: "AUTOMATION",
+    },
+  ],
+
+  implementation: [
+    "Developed the frontend application using React and TypeScript",
+    "Implemented backend application services using Laravel 12",
+    "Integrated PostgreSQL for persistent application data",
+    "Integrated Redis for caching and supporting application workflows",
+    "Implemented authentication and authorization using Laravel Sanctum",
+    "Integrated Laravel Reverb for real-time communication",
+    "Developed document management and versioning capabilities",
+    "Implemented document extraction and intelligence workflows",
+    "Developed household, task and obligation management features",
+    "Implemented finance, subscription and asset management capabilities",
+    "Integrated calendar, notification and intelligent search functionality",
+    "Developed Python and FastAPI-based AI service integration",
+    "Implemented grounded AI assistance and evidence-based recommendations",
+    "Designed approval-controlled workflows with authorization checks and audit trails",
+    "Developed analytics and reporting capabilities",
+  ],
+
+  security: [
+    {
+      title: "Authentication & authorization",
+      detail:
+        "Uses authentication and authorization controls to protect application resources and restrict access to permitted information.",
+      category: "Access Control",
+    },
+    {
+      title: "Household data isolation",
+      detail:
+        "AI assistance and application workflows are designed around authorized household information.",
+      category: "Data Protection",
+    },
+    {
+      title: "Grounded AI responses",
+      detail:
+        "Uses available evidence and citation-oriented validation to support reliable AI-generated responses.",
+      category: "AI Security",
+    },
+    {
+      title: "Human-approved actions",
+      detail:
+        "Important proposed actions require user approval rather than being executed automatically by the AI assistant.",
+      category: "Human Oversight",
+    },
+    {
+      title: "Auditability",
+      detail:
+        "Uses audit trails to support traceability and accountability across important workflows.",
+      category: "Auditability",
+    },
+  ],
+
+  engineering: [
+    {
+      title: "Full-stack architecture",
+      detail:
+        "Separates the React and TypeScript frontend from Laravel backend services and supporting AI components.",
+      category: "Architecture",
+    },
+    {
+      title: "Modular application services",
+      detail:
+        "Organizes document, household, finance, productivity and AI capabilities into distinct functional areas.",
+      category: "Maintainability",
+    },
+    {
+      title: "AI service integration",
+      detail:
+        "Connects Python and FastAPI-based AI capabilities with the main application backend.",
+      category: "AI Integration",
+    },
+    {
+      title: "Evidence-based AI",
+      detail:
+        "Uses authorized application information to support grounded responses and relevant recommendations.",
+      category: "AI Engineering",
+    },
+    {
+      title: "Approval-oriented automation",
+      detail:
+        "Combines automation workflows with user approval, authorization checks and traceable actions.",
+      category: "Workflow Safety",
+    },
+  ],
+
+  outcomes: [
+    {
+      value: "12+",
+      label: "Integrated personal and household management capabilities",
+    },
+    {
+      value: "AI",
+      label: "Grounded AI assistance and evidence-based recommendations",
+    },
+    {
+      value: "HITL",
+      label: "Human-approved workflows for important actions",
+    },
+    {
+      value: "Full-Stack",
+      label: "Integrated Laravel, React and Python-based architecture",
+    },
+  ],
+
+  designSystem: {
+    colors: [
+      { name: "LifePilot Blue", hex: "#3B82F6" },
+      { name: "Intelligence Violet", hex: "#8B5CF6" },
+      { name: "Success Green", hex: "#22C55E" },
+      { name: "Warm Amber", hex: "#F59E0B" },
+      { name: "Deep Navy", hex: "#0F172A" },
+    ],
+    typography: [
+      "Modern sans-serif — personal productivity and management interfaces",
+      "Monospace — technical data and system information",
+    ],
+  },
+
+  gallery: [
+    {
+      src: project10Image2,
+      caption: "LifePilot AI personal life operations dashboard",
+    },
+    {
+      src: project10Image3,
+      caption: "Document management and household information interface",
+    },
+    {
+      src: project10Image4,
+      caption: "AI assistant and intelligent life-management workflows",
+    },
+  ],
   },
   {
     // ── card ──
