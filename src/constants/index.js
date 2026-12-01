@@ -572,7 +572,7 @@ const projects = [
     { name: "AI Automation", color: "blue-text-gradient" },
   ],
   image: project10Main,
-  source_code_link: "",
+  source_code_link: "https://github.com/GihanShavinda/LifePilot_Platform",
   live_link: "",
 
   // ── case study ──
