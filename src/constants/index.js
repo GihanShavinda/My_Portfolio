@@ -72,6 +72,11 @@ import project11Image2 from "../assets/projects/project 11/project_11_2.png";
 import project11Image3 from "../assets/projects/project 11/project_11_3.png";
 import project11Image4 from "../assets/projects/project 11/project_11_4.png";
 
+import project12Main from "../assets/projects/project 12/project_12_1.png";
+import project12Image2 from "../assets/projects/project 12/project_12_2.png";
+import project12Image3 from "../assets/projects/project 12/project_12_3.png";
+import project12Image4 from "../assets/projects/project 12/project_12_4.png";
+
 export const navLinks = [
   { id: "about", title: "About" },
   { id: "skills", title: "Skills" },
@@ -921,6 +926,424 @@ const projects = [
     },
   ],
 
+  },
+  {
+  // ── card ──
+  slug: "vulnforge-ai-evidence-driven-vulnerability-management-and-security-engineering-platform",
+  name: "🛡️ VulnForge AI — AI-Powered Vulnerability Management & Security Engineering Platform",
+  tagline:
+    "An evidence-driven AI-powered security engineering platform that transforms vulnerability discovery, security assessment, threat intelligence and remediation into an integrated defensive security workflow.",
+
+  description:
+    "A modular vulnerability management and security engineering platform developed using Python, FastAPI, React, TypeScript, PostgreSQL and Neo4j. VulnForge AI integrates network asset discovery, service and operating system fingerprinting, authenticated security assessments, SBOM analysis, vulnerability intelligence, configuration assessment, web and TLS security assessment, secret exposure detection, lifecycle analysis, exploitability evidence classification and attack graph visualization. Its explainable, evidence-grounded AI analyst supports security investigations, while environmental risk prioritization and remediation verification help security teams make informed defensive decisions. Developed and tested using a native VMware-based security lab without requiring Docker or container runtimes.",
+
+  tags: [
+    { name: "Python / FastAPI", color: "blue-text-gradient" },
+    { name: "React / TypeScript", color: "green-text-gradient" },
+    { name: "Cybersecurity", color: "red-text-gradient" },
+    { name: "AI Security Analysis", color: "orange-text-gradient" },
+    { name: "PostgreSQL", color: "blue-text-gradient" },
+    { name: "Neo4j", color: "pink-text-gradient" },
+    { name: "Threat Intelligence", color: "green-text-gradient" },
+    { name: "VMware Security Lab", color: "orange-text-gradient" },
+  ],
+
+  image: project12Main,
+  source_code_link: "https://github.com/GihanShavinda/VulnForge-AI",
+  live_link: "",
+
+  // ── case study ──
+  overview:
+    "VulnForge AI 2.0 is an evidence-driven vulnerability management and defensive security engineering platform designed to provide a structured understanding of an organization's attack surface and security exposure. It brings together network discovery, vulnerability assessment, threat intelligence, configuration analysis, security evidence correlation, attack graph generation, risk prioritization and remediation workflows. The platform combines conventional security assessment tools with grounded AI assistance to help analysts understand findings, investigate potential attack paths and prioritize remediation based on available evidence.",
+
+  industry:
+    "Cybersecurity · Security Engineering · Vulnerability Management · AI Security · Threat Intelligence",
+
+  deliverables: [
+    "Modular vulnerability management platform",
+    "Network asset discovery and asset reconciliation",
+    "Network service and exposure assessment",
+    "Operating system and technology fingerprinting",
+    "Authenticated security assessment workflows",
+    "Evidence comparison and assessment history",
+    "Software Bill of Materials (SBOM) analysis",
+    "Vulnerability intelligence integration",
+    "NVD and OSV vulnerability intelligence",
+    "CISA Known Exploited Vulnerabilities (KEV) integration",
+    "FIRST EPSS threat intelligence integration",
+    "CWE, CAPEC and MITRE ATT&CK context mapping",
+    "CVSS v3.1 and CVSS v4 severity analysis",
+    "Environmental risk prioritization",
+    "Security configuration assessment",
+    "Web security assessment evidence ingestion",
+    "TLS security assessment",
+    "Secret exposure detection",
+    "Operating system and software lifecycle analysis",
+    "Exploitability evidence classification",
+    "Neo4j-powered attack graph generation",
+    "Security control awareness and assessment context",
+    "Grounded AI security analyst",
+    "Remediation planning and verification workflows",
+    "Security reassessment and evaluation capabilities",
+    "Security dashboards and reporting capabilities",
+    "Native VMware-based security testing environment",
+  ],
+
+  technologies: [
+    "Python",
+    "FastAPI",
+    "React",
+    "TypeScript",
+    "Vite",
+    "PostgreSQL 18",
+    "Neo4j Community 5",
+    "Pydantic",
+    "SQLAlchemy",
+    "Alembic",
+    "Nmap",
+    "XML Security Scan Parsing",
+    "SBOM",
+    "NVD API",
+    "OSV API",
+    "CISA KEV",
+    "FIRST EPSS",
+    "CVSS v3.1",
+    "CVSS v4",
+    "CWE",
+    "CAPEC",
+    "MITRE ATT&CK",
+    "VMware Workstation",
+    "REST APIs",
+  ],
+
+  role:
+    "Security Engineering · Full-Stack Development · Backend Engineering · Vulnerability Research · AI Integration · System Architecture",
+
+  projectType:
+    "AI-Powered Vulnerability Management & Defensive Security Engineering Platform",
+
+  status:
+    "V1–V20 Backend Capabilities Implemented · Frontend Integration and End-to-End Validation in Progress",
+
+  highlights: [
+    "Combines multiple security assessment capabilities within one modular platform",
+    "Correlates asset discovery, service exposure and vulnerability intelligence",
+    "Supports authenticated assessment and structured security evidence comparison",
+    "Integrates NVD, OSV, CISA KEV and FIRST EPSS vulnerability intelligence",
+    "Uses CVSS severity and environmental context for risk prioritization",
+    "Builds attack relationship graphs using Neo4j",
+    "Provides grounded AI-assisted security analysis using structured evidence",
+    "Supports remediation planning, reassessment and verification workflows",
+    "Uses a native VMware-based security lab without Docker dependencies",
+    "Applies explicit network scope validation and evidence-first assessment principles",
+  ],
+
+  context:
+    "Modern IT environments contain interconnected assets, services, software components and security configurations. Security teams often rely on multiple disconnected tools to discover assets, identify vulnerabilities, assess exposure, correlate threat intelligence and track remediation. This fragmentation makes it difficult to maintain a consistent understanding of security posture and identify relationships between individual weaknesses. VulnForge AI was developed to bring these activities into a unified evidence-driven security engineering platform.",
+
+  problem:
+    "Traditional vulnerability management workflows frequently separate asset discovery, vulnerability scanning, threat intelligence, configuration assessment and remediation tracking. Individual findings may not provide enough context to understand their environmental significance, relationships with other weaknesses or potential attack paths. Security analysts also need reliable evidence to distinguish confirmed findings from assumptions, prioritize remediation and verify whether corrective actions have actually reduced exposure. A unified platform is required to correlate these security activities while maintaining scope control, evidence traceability and responsible assessment practices.",
+
+  solution:
+    "VulnForge AI provides a modular security engineering platform that combines network discovery, authenticated assessment, SBOM analysis, vulnerability intelligence, configuration assessment, web and TLS security analysis, secret detection and lifecycle evaluation. It correlates structured findings with security frameworks and vulnerability intelligence sources, applies CVSS-based severity and environmental risk prioritization, and represents asset relationships through Neo4j attack graphs. A grounded AI analyst uses available security evidence to support investigations and explain findings. Remediation and reassessment workflows provide a structured approach to tracking and verifying defensive improvements.",
+
+  architecture: [
+    {
+      title: "Frontend Application",
+      detail:
+        "React, TypeScript and Vite provide the user interface for asset management, security assessments, vulnerability intelligence, risk analysis, attack graph exploration and remediation workflows.",
+    },
+    {
+      title: "Backend API Layer",
+      detail:
+        "Python and FastAPI provide modular REST APIs, application services, assessment orchestration, data validation and integration between security engineering components.",
+    },
+    {
+      title: "Relational Data Layer",
+      detail:
+        "PostgreSQL stores structured application data, assets, assessment records, vulnerability findings, evidence, remediation information and related security management records.",
+    },
+    {
+      title: "Security Assessment Engine",
+      detail:
+        "Integrates network discovery, service fingerprinting, authenticated assessment, SBOM analysis, configuration checks, web assessment evidence, TLS evaluation and secret detection workflows.",
+    },
+    {
+      title: "Threat Intelligence Layer",
+      detail:
+        "Integrates NVD, OSV, CISA KEV and FIRST EPSS information to enrich vulnerability findings with external intelligence and exploitation context.",
+    },
+    {
+      title: "Security Knowledge Layer",
+      detail:
+        "Maps security weaknesses and adversary context using CWE, CAPEC and MITRE ATT&CK to provide additional context for vulnerability investigations.",
+    },
+    {
+      title: "Attack Graph Engine",
+      detail:
+        "Neo4j represents relationships between assets, exposures, vulnerabilities and security findings to support attack-path and relationship analysis.",
+    },
+    {
+      title: "AI Analyst Layer",
+      detail:
+        "Grounded AI analysis uses structured security evidence to generate contextual explanations and analyst-oriented insights without treating unsupported assumptions as confirmed findings.",
+    },
+    {
+      title: "Remediation & Evaluation Layer",
+      detail:
+        "Supports remediation planning, reassessment, verification, evaluation metrics and security reporting workflows.",
+    },
+    {
+      title: "VMware Security Lab",
+      detail:
+        "A native VMware Workstation environment provides isolated security testing infrastructure using Kali Linux, Metasploitable 2, Ubuntu and Windows virtual machines.",
+    },
+  ],
+
+  features: [
+    {
+      title: "Network Asset Discovery",
+      detail:
+        "Discovers network assets within explicitly authorized network scopes and supports asset reconciliation and identification of changes across discovery runs.",
+      meta: "ASSET DISCOVERY",
+    },
+    {
+      title: "Service & Exposure Assessment",
+      detail:
+        "Analyzes discovered network services, open ports, service versions and exposure changes to build a structured understanding of the attack surface.",
+      meta: "ATTACK SURFACE",
+    },
+    {
+      title: "Authenticated Security Assessment",
+      detail:
+        "Supports authenticated assessment workflows and structured evidence comparison for authorized target systems.",
+      meta: "AUTHENTICATED SCANNING",
+    },
+    {
+      title: "SBOM & Vulnerability Intelligence",
+      detail:
+        "Analyzes software component information and enriches vulnerability findings using NVD, OSV, CISA KEV and FIRST EPSS.",
+      meta: "VULNERABILITY INTELLIGENCE",
+    },
+    {
+      title: "Security Configuration Assessment",
+      detail:
+        "Evaluates security configuration evidence and provides additional context for identifying configuration weaknesses.",
+      meta: "CONFIGURATION SECURITY",
+    },
+    {
+      title: "Web & TLS Security Assessment",
+      detail:
+        "Processes web security assessment evidence and evaluates TLS-related security information to identify relevant weaknesses.",
+      meta: "WEB SECURITY",
+    },
+    {
+      title: "Secret Exposure Detection",
+      detail:
+        "Identifies potential exposed secrets through structured detection patterns and security evidence analysis.",
+      meta: "SECRET DETECTION",
+    },
+    {
+      title: "Lifecycle & Exploitability Analysis",
+      detail:
+        "Considers operating system and software lifecycle information alongside exploitability evidence classification.",
+      meta: "EXPOSURE ANALYSIS",
+    },
+    {
+      title: "Attack Graph Visualization",
+      detail:
+        "Uses Neo4j to represent relationships between assets, vulnerabilities and security findings for attack-path analysis.",
+      meta: "ATTACK GRAPH",
+    },
+    {
+      title: "Environmental Risk Prioritization",
+      detail:
+        "Combines vulnerability severity with environmental context to support more meaningful remediation prioritization.",
+      meta: "RISK MANAGEMENT",
+    },
+    {
+      title: "Grounded AI Security Analyst",
+      detail:
+        "Uses structured assessment evidence to support security investigations, explanations and analyst decision-making.",
+      meta: "AI SECURITY",
+    },
+    {
+      title: "Remediation & Verification",
+      detail:
+        "Supports remediation planning, security reassessment and verification workflows to help track defensive improvements.",
+      meta: "REMEDIATION",
+    },
+  ],
+
+  implementation: [
+    "Designed a modular security engineering architecture using Python and FastAPI",
+    "Implemented relational data management using PostgreSQL and database migrations",
+    "Developed network asset discovery and reconciliation capabilities",
+    "Implemented network service discovery and exposure change analysis",
+    "Integrated operating system and technology fingerprinting",
+    "Developed authenticated assessment and evidence comparison workflows",
+    "Implemented SBOM-based software vulnerability analysis",
+    "Integrated NVD and OSV vulnerability intelligence sources",
+    "Integrated CISA KEV and FIRST EPSS threat intelligence context",
+    "Mapped vulnerability information to CWE, CAPEC and MITRE ATT&CK",
+    "Implemented CVSS v3.1 and CVSS v4 severity analysis",
+    "Developed environmental risk prioritization capabilities",
+    "Implemented security configuration assessment workflows",
+    "Integrated web security assessment evidence processing",
+    "Developed TLS security assessment and secret exposure detection",
+    "Implemented software lifecycle and exploitability evidence classification",
+    "Integrated Neo4j for attack relationship graph generation",
+    "Developed security control awareness and assessment context",
+    "Implemented grounded AI analyst and evidence-oriented analysis workflows",
+    "Developed remediation, reassessment and verification capabilities",
+    "Implemented evaluation, dashboard and reporting components",
+    "Established a native VMware-based security testing environment",
+  ],
+
+  security: [
+    {
+      title: "Explicit assessment scope",
+      detail:
+        "Restricts active discovery and assessment workflows to explicitly authorized network scopes, supporting controlled security testing.",
+      category: "Scope Control",
+    },
+    {
+      title: "Evidence-first assessment",
+      detail:
+        "Uses structured assessment evidence to support findings and avoids treating missing scan information as proof that a service or vulnerability is absent.",
+      category: "Evidence Integrity",
+    },
+    {
+      title: "Authenticated assessment",
+      detail:
+        "Supports authorized credential-based assessment workflows with encrypted credential profile handling.",
+      category: "Authentication",
+    },
+    {
+      title: "Responsible exploitability classification",
+      detail:
+        "Classifies exploitability evidence without automatically exploiting discovered vulnerabilities.",
+      category: "Defensive Security",
+    },
+    {
+      title: "Threat intelligence enrichment",
+      detail:
+        "Uses established vulnerability intelligence sources and security frameworks to provide additional context for security findings.",
+      category: "Threat Intelligence",
+    },
+    {
+      title: "Grounded AI analysis",
+      detail:
+        "Uses available structured security evidence to support AI-generated explanations and analyst insights.",
+      category: "AI Security",
+    },
+    {
+      title: "Remediation verification",
+      detail:
+        "Supports reassessment and verification workflows to evaluate whether reported security weaknesses have been addressed.",
+      category: "Security Validation",
+    },
+    {
+      title: "Isolated testing environment",
+      detail:
+        "Uses a dedicated VMware Host-Only lab network for controlled testing instead of requiring exposure to unrelated networks.",
+      category: "Lab Isolation",
+    },
+  ],
+
+  engineering: [
+    {
+      title: "Modular security architecture",
+      detail:
+        "Separates asset discovery, vulnerability analysis, threat intelligence, risk assessment, AI analysis and remediation into dedicated functional components.",
+      category: "Architecture",
+    },
+    {
+      title: "Evidence correlation",
+      detail:
+        "Connects structured findings from different assessment stages to support more complete security analysis.",
+      category: "Data Engineering",
+    },
+    {
+      title: "Graph-based security analysis",
+      detail:
+        "Uses Neo4j to represent relationships between assets, vulnerabilities and exposure information.",
+      category: "Graph Engineering",
+    },
+    {
+      title: "Grounded AI integration",
+      detail:
+        "Connects AI-assisted analysis with structured security evidence to support traceable analyst-oriented insights.",
+      category: "AI Engineering",
+    },
+    {
+      title: "Security framework integration",
+      detail:
+        "Uses CVSS, CWE, CAPEC and MITRE ATT&CK context to enrich security findings and support consistent analysis.",
+      category: "Security Engineering",
+    },
+    {
+      title: "Native VMware infrastructure",
+      detail:
+        "Uses Windows and Linux virtual machines with VMware Workstation to build and validate a dedicated security testing environment without Docker.",
+      category: "Infrastructure Engineering",
+    },
+    {
+      title: "Risk-based remediation",
+      detail:
+        "Separates technical vulnerability severity from environmental prioritization to support more context-aware remediation decisions.",
+      category: "Risk Engineering",
+    },
+  ],
+
+  outcomes: [
+    {
+      value: "20",
+      label: "Backend implementation milestones",
+    },
+    {
+      value: "10+",
+      label: "Integrated security assessment and analysis areas",
+    },
+    {
+      value: "4",
+      label: "Core VMware security lab virtual machines",
+    },
+    {
+      value: "Graph AI",
+      label: "Neo4j attack relationships and grounded AI analysis",
+    },
+  ],
+
+  designSystem: {
+    colors: [
+      { name: "Forge Navy", hex: "#0B1120" },
+      { name: "Cyber Blue", hex: "#2563EB" },
+      { name: "Security Green", hex: "#22C55E" },
+      { name: "Alert Red", hex: "#EF4444" },
+      { name: "Intelligence Violet", hex: "#8B5CF6" },
+      { name: "Slate Gray", hex: "#64748B" },
+    ],
+    typography: [
+      "Modern sans-serif — security dashboards and analyst interfaces",
+      "Monospace — IP addresses, scan evidence, technical findings and security data",
+    ],
+  },
+
+  gallery: [
+    {
+      src: project12Image2,
+      caption: "VulnForge AI vulnerability management and security assessment interface",
+    },
+    {
+      src: project12Image3,
+      caption: "Security intelligence, risk analysis and attack relationship visualization",
+    },
+    {
+      src: project12Image4,
+      caption: "VulnForge AI security analyst and remediation management interface",
+    },
+  ],
   },
   {
   // ── card ──
